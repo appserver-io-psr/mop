@@ -34,6 +34,13 @@ namespace AppserverIo\Psr\MetaobjectProtocol\Dbc\Annotations;
  */
 class Requires
 {
+
+    /**
+     * The name.
+     *
+     * @var mixed
+     */
+    protected $name;
     /**
      * The annotation which identifies this annotation class
      *

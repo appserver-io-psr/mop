@@ -29,7 +29,7 @@ namespace AppserverIo\Psr\MetaobjectProtocol\Aop\Annotations;
  * @link      https://github.com/appserver-io-psr/mop
  * @link      http://www.appserver.io/
  */
-class IntroduceTest extends \PHPUnit_Framework_TestCase
+class IntroduceTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
