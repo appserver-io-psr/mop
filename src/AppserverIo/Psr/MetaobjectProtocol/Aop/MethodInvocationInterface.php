@@ -118,11 +118,11 @@ interface MethodInvocationInterface
     /**
      * Used to injection the thrown exception, if any
      *
-     * @param \Exception $exception The exception instance to inject
+     * @param \Throwable $exception The exception instance to inject
      *
      * @return null
      */
-    public function injectThrownException(\Exception $exception);
+    public function injectThrownException(\Throwable $exception);
 
     /**
      * Getter method for property $isAbstract
